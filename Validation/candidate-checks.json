@@ -1,0 +1,523 @@
+{
+  "iapwsVersion": "1.5.5",
+  "candidate": true,
+  "checks": [
+    {
+      "label": "R1 P=3 T=300 v",
+      "actual": 0.0010021516796866938,
+      "expected": 0.00100215168,
+      "relativeError": 3.1263358568622834e-10
+    },
+    {
+      "label": "iapws R1 P=3 T=300 v",
+      "actual": 0.0010021516796866938,
+      "expected": 0.0010021516796866943,
+      "relativeError": 4.440892098500626e-16
+    },
+    {
+      "label": "R1 P=3 T=300 h",
+      "actual": 115.33127302143848,
+      "expected": 115.331273,
+      "relativeError": 1.8588619532522443e-10
+    },
+    {
+      "label": "iapws R1 P=3 T=300 h",
+      "actual": 115.33127302143848,
+      "expected": 115.33127302143888,
+      "relativeError": 3.4416913763379853e-15
+    },
+    {
+      "label": "R1 P=3 T=300 s",
+      "actual": 0.39229479240262427,
+      "expected": 0.392294792,
+      "relativeError": 1.026330798126196e-09
+    },
+    {
+      "label": "iapws R1 P=3 T=300 s",
+      "actual": 0.39229479240262427,
+      "expected": 0.39229479240262577,
+      "relativeError": 3.774758283725532e-15
+    },
+    {
+      "label": "R1 P=80 T=300 v",
+      "actual": 0.0009711808940216295,
+      "expected": 0.000971180894,
+      "relativeError": 2.2271295918585565e-11
+    },
+    {
+      "label": "iapws R1 P=80 T=300 v",
+      "actual": 0.0009711808940216295,
+      "expected": 0.0009711808940216298,
+      "relativeError": 3.3306690738754696e-16
+    },
+    {
+      "label": "R1 P=80 T=300 h",
+      "actual": 184.14282773425447,
+      "expected": 184.142828,
+      "relativeError": 1.4431490447108786e-09
+    },
+    {
+      "label": "iapws R1 P=80 T=300 h",
+      "actual": 184.14282773425447,
+      "expected": 184.1428277342547,
+      "relativeError": 1.2212453270876722e-15
+    },
+    {
+      "label": "R1 P=80 T=300 s",
+      "actual": 0.36856385239848066,
+      "expected": 0.368563852,
+      "relativeError": 1.0811711526059753e-09
+    },
+    {
+      "label": "iapws R1 P=80 T=300 s",
+      "actual": 0.36856385239848066,
+      "expected": 0.3685638523984814,
+      "relativeError": 1.9984014443252818e-15
+    },
+    {
+      "label": "R1 P=3 T=500 v",
+      "actual": 0.001202418003378339,
+      "expected": 0.001202418,
+      "relativeError": 2.8096212023598355e-09
+    },
+    {
+      "label": "iapws R1 P=3 T=500 v",
+      "actual": 0.001202418003378339,
+      "expected": 0.001202418003378339,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R1 P=3 T=500 h",
+      "actual": 975.5422390972254,
+      "expected": 975.542239,
+      "relativeError": 9.96629445637609e-11
+    },
+    {
+      "label": "iapws R1 P=3 T=500 h",
+      "actual": 975.5422390972254,
+      "expected": 975.5422390972249,
+      "relativeError": 6.661338147750939e-16
+    },
+    {
+      "label": "R1 P=3 T=500 s",
+      "actual": 2.5804191200518107,
+      "expected": 2.58041912,
+      "relativeError": 2.0078383400345956e-11
+    },
+    {
+      "label": "iapws R1 P=3 T=500 s",
+      "actual": 2.5804191200518107,
+      "expected": 2.5804191200518094,
+      "relativeError": 4.440892098500626e-16
+    },
+    {
+      "label": "R2 P=0.0035 T=300 v",
+      "actual": 39.49138663776298,
+      "expected": 39.4913866,
+      "relativeError": 9.56233314752808e-10
+    },
+    {
+      "label": "iapws R2 P=0.0035 T=300 v",
+      "actual": 39.49138663776298,
+      "expected": 39.49138663776298,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R2 P=0.0035 T=300 h",
+      "actual": 2549.91145084002,
+      "expected": 2549.91145,
+      "relativeError": 3.294309269818996e-10
+    },
+    {
+      "label": "iapws R2 P=0.0035 T=300 h",
+      "actual": 2549.91145084002,
+      "expected": 2549.9114508400203,
+      "relativeError": 2.220446049250313e-16
+    },
+    {
+      "label": "R2 P=0.0035 T=300 s",
+      "actual": 8.52238966733579,
+      "expected": 8.52238967,
+      "relativeError": 3.126130465602728e-10
+    },
+    {
+      "label": "iapws R2 P=0.0035 T=300 s",
+      "actual": 8.52238966733579,
+      "expected": 8.522389667335792,
+      "relativeError": 2.220446049250313e-16
+    },
+    {
+      "label": "R2 P=0.0035 T=700 v",
+      "actual": 92.30158981741967,
+      "expected": 92.3015898,
+      "relativeError": 1.887254796884008e-10
+    },
+    {
+      "label": "iapws R2 P=0.0035 T=700 v",
+      "actual": 92.30158981741967,
+      "expected": 92.30158981741968,
+      "relativeError": 1.1102230246251565e-16
+    },
+    {
+      "label": "R2 P=0.0035 T=700 h",
+      "actual": 3335.683753731224,
+      "expected": 3335.68375,
+      "relativeError": 1.1185783410638805e-09
+    },
+    {
+      "label": "iapws R2 P=0.0035 T=700 h",
+      "actual": 3335.683753731224,
+      "expected": 3335.683753731224,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R2 P=0.0035 T=700 s",
+      "actual": 10.174999578595989,
+      "expected": 10.1749996,
+      "relativeError": 2.1035884145703676e-09
+    },
+    {
+      "label": "iapws R2 P=0.0035 T=700 s",
+      "actual": 10.174999578595989,
+      "expected": 10.174999578595989,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R2 P=30 T=700 v",
+      "actual": 0.005429466194617726,
+      "expected": 0.00542946619,
+      "relativeError": 8.504936754860637e-10
+    },
+    {
+      "label": "iapws R2 P=30 T=700 v",
+      "actual": 0.005429466194617726,
+      "expected": 0.005429466194617726,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R2 P=30 T=700 h",
+      "actual": 2631.494744844808,
+      "expected": 2631.49474,
+      "relativeError": 1.841085950360366e-09
+    },
+    {
+      "label": "iapws R2 P=30 T=700 h",
+      "actual": 2631.494744844808,
+      "expected": 2631.4947448448074,
+      "relativeError": 2.220446049250313e-16
+    },
+    {
+      "label": "R2 P=30 T=700 s",
+      "actual": 5.17540298229907,
+      "expected": 5.17540298,
+      "relativeError": 4.442299861295851e-10
+    },
+    {
+      "label": "iapws R2 P=30 T=700 s",
+      "actual": 5.17540298229907,
+      "expected": 5.175402982299071,
+      "relativeError": 2.220446049250313e-16
+    },
+    {
+      "label": "R5 P=0.5 T=1500 v",
+      "actual": 1.38455089878153,
+      "expected": 1.3845509,
+      "relativeError": 8.800471462677706e-10
+    },
+    {
+      "label": "iapws R5 P=0.5 T=1500 v",
+      "actual": 1.38455089878153,
+      "expected": 1.38455089878153,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R5 P=0.5 T=1500 h",
+      "actual": 5219.768551208338,
+      "expected": 5219.76855,
+      "relativeError": 2.314926028645914e-10
+    },
+    {
+      "label": "iapws R5 P=0.5 T=1500 h",
+      "actual": 5219.768551208338,
+      "expected": 5219.768551208338,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R5 P=0.5 T=1500 s",
+      "actual": 9.654088753312948,
+      "expected": 9.65408875,
+      "relativeError": 3.4316527397493246e-10
+    },
+    {
+      "label": "iapws R5 P=0.5 T=1500 s",
+      "actual": 9.654088753312948,
+      "expected": 9.654088753312948,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R5 P=30 T=1500 v",
+      "actual": 0.023076129947253575,
+      "expected": 0.0230761299,
+      "relativeError": 2.0477253226403036e-09
+    },
+    {
+      "label": "iapws R5 P=30 T=1500 v",
+      "actual": 0.023076129947253575,
+      "expected": 0.023076129947253575,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R5 P=30 T=1500 h",
+      "actual": 5167.235140089517,
+      "expected": 5167.23514,
+      "relativeError": 1.7323920076250943e-11
+    },
+    {
+      "label": "iapws R5 P=30 T=1500 h",
+      "actual": 5167.235140089517,
+      "expected": 5167.235140089517,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R5 P=30 T=1500 s",
+      "actual": 7.729701326182764,
+      "expected": 7.72970133,
+      "relativeError": 4.938400799403553e-10
+    },
+    {
+      "label": "iapws R5 P=30 T=1500 s",
+      "actual": 7.729701326182764,
+      "expected": 7.729701326182764,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R5 P=30 T=2000 v",
+      "actual": 0.031138521869886096,
+      "expected": 0.0311385219,
+      "relativeError": 9.670948486473208e-10
+    },
+    {
+      "label": "iapws R5 P=30 T=2000 v",
+      "actual": 0.031138521869886096,
+      "expected": 0.0311385218698861,
+      "relativeError": 1.1102230246251565e-16
+    },
+    {
+      "label": "R5 P=30 T=2000 h",
+      "actual": 6571.226038618479,
+      "expected": 6571.22604,
+      "relativeError": 2.1023782714735262e-10
+    },
+    {
+      "label": "iapws R5 P=30 T=2000 h",
+      "actual": 6571.226038618479,
+      "expected": 6571.226038618477,
+      "relativeError": 2.220446049250313e-16
+    },
+    {
+      "label": "R5 P=30 T=2000 s",
+      "actual": 8.536405231138058,
+      "expected": 8.53640523,
+      "relativeError": 1.333182453322479e-10
+    },
+    {
+      "label": "iapws R5 P=30 T=2000 s",
+      "actual": 8.536405231138058,
+      "expected": 8.536405231138058,
+      "relativeError": 0.0
+    },
+    {
+      "label": "R3 rho=500 T=650 P",
+      "actual": 25.583701818522044,
+      "expected": 25.5837018,
+      "relativeError": 7.23978210714904e-10
+    },
+    {
+      "label": "iapws R3 rho=500 T=650 P",
+      "actual": 25.583701818522044,
+      "expected": 25.583701818521472,
+      "relativeError": 2.2426505097428162e-14
+    },
+    {
+      "label": "R3 rho=500 T=650 h",
+      "actual": 1863.4301898334231,
+      "expected": 1863.43019,
+      "relativeError": 8.939260442986097e-11
+    },
+    {
+      "label": "iapws R3 rho=500 T=650 h",
+      "actual": 1863.4301898334231,
+      "expected": 1863.430189833417,
+      "relativeError": 3.3306690738754696e-15
+    },
+    {
+      "label": "R3 rho=500 T=650 s",
+      "actual": 4.054272733339393,
+      "expected": 4.05427273,
+      "relativeError": 8.236724635679593e-10
+    },
+    {
+      "label": "iapws R3 rho=500 T=650 s",
+      "actual": 4.054272733339393,
+      "expected": 4.054272733339383,
+      "relativeError": 2.4424906541753444e-15
+    },
+    {
+      "label": "R3 rho=200 T=650 P",
+      "actual": 22.29306425661085,
+      "expected": 22.2930643,
+      "relativeError": 1.9463071154746103e-09
+    },
+    {
+      "label": "iapws R3 rho=200 T=650 P",
+      "actual": 22.29306425661085,
+      "expected": 22.293064256610858,
+      "relativeError": 3.3306690738754696e-16
+    },
+    {
+      "label": "R3 rho=200 T=650 h",
+      "actual": 2375.1240054481327,
+      "expected": 2375.12401,
+      "relativeError": 1.9164756448475373e-09
+    },
+    {
+      "label": "iapws R3 rho=200 T=650 h",
+      "actual": 2375.1240054481327,
+      "expected": 2375.124005448134,
+      "relativeError": 5.551115123125783e-16
+    },
+    {
+      "label": "R3 rho=200 T=650 s",
+      "actual": 4.85438791974196,
+      "expected": 4.85438792,
+      "relativeError": 5.315603512912048e-11
+    },
+    {
+      "label": "iapws R3 rho=200 T=650 s",
+      "actual": 4.85438791974196,
+      "expected": 4.854387919741961,
+      "relativeError": 2.220446049250313e-16
+    },
+    {
+      "label": "R3 rho=500 T=750 P",
+      "actual": 78.30956391691703,
+      "expected": 78.3095639,
+      "relativeError": 2.160276402207728e-10
+    },
+    {
+      "label": "iapws R3 rho=500 T=750 P",
+      "actual": 78.30956391691703,
+      "expected": 78.3095639169169,
+      "relativeError": 1.5543122344752192e-15
+    },
+    {
+      "label": "R3 rho=500 T=750 h",
+      "actual": 2258.688445460261,
+      "expected": 2258.68845,
+      "relativeError": 2.009900579302837e-09
+    },
+    {
+      "label": "iapws R3 rho=500 T=750 h",
+      "actual": 2258.688445460261,
+      "expected": 2258.688445460257,
+      "relativeError": 1.7763568394002505e-15
+    },
+    {
+      "label": "R3 rho=500 T=750 s",
+      "actual": 4.469719056216711,
+      "expected": 4.46971906,
+      "relativeError": 8.464265954799544e-10
+    },
+    {
+      "label": "iapws R3 rho=500 T=750 s",
+      "actual": 4.469719056216711,
+      "expected": 4.469719056216706,
+      "relativeError": 8.881784197001252e-16
+    },
+    {
+      "label": "Psat T=300",
+      "actual": 0.0035365894130130106,
+      "expected": 0.00353658941,
+      "relativeError": 8.519538408080507e-10
+    },
+    {
+      "label": "iapws Psat T=300",
+      "actual": 0.0035365894130130106,
+      "expected": 0.0035365894130130106,
+      "relativeError": 0.0
+    },
+    {
+      "label": "Psat T=500",
+      "actual": 2.638897756273222,
+      "expected": 2.63889776,
+      "relativeError": 1.4122479852218817e-09
+    },
+    {
+      "label": "iapws Psat T=500",
+      "actual": 2.638897756273222,
+      "expected": 2.638897756273222,
+      "relativeError": 0.0
+    },
+    {
+      "label": "Psat T=600",
+      "actual": 12.344314578376647,
+      "expected": 12.3443146,
+      "relativeError": 1.7516852413024253e-09
+    },
+    {
+      "label": "iapws Psat T=600",
+      "actual": 12.344314578376647,
+      "expected": 12.344314578376647,
+      "relativeError": 0.0
+    },
+    {
+      "label": "Tsat P=0.1",
+      "actual": 372.7559186113376,
+      "expected": 372.755919,
+      "relativeError": 1.0426726149148635e-09
+    },
+    {
+      "label": "iapws Tsat P=0.1",
+      "actual": 372.7559186113376,
+      "expected": 372.7559186113376,
+      "relativeError": 0.0
+    },
+    {
+      "label": "Tsat P=1",
+      "actual": 453.0356323914666,
+      "expected": 453.035632,
+      "relativeError": 8.64096572072981e-10
+    },
+    {
+      "label": "iapws Tsat P=1",
+      "actual": 453.0356323914666,
+      "expected": 453.0356323914666,
+      "relativeError": 0.0
+    },
+    {
+      "label": "Tsat P=10",
+      "actual": 584.1494879985282,
+      "expected": 584.149488,
+      "relativeError": 2.5195401320843303e-12
+    },
+    {
+      "label": "iapws Tsat P=10",
+      "actual": 584.1494879985282,
+      "expected": 584.1494879985282,
+      "relativeError": 0.0
+    },
+    {
+      "label": "B23 T=623.15",
+      "actual": 16.529164252621626,
+      "expected": 16.5291643,
+      "relativeError": 2.866350268249107e-09
+    },
+    {
+      "label": "B23 inverse",
+      "actual": 623.1499999999534,
+      "expected": 623.15,
+      "relativeError": 7.482903185973555e-14
+    }
+  ],
+  "maximumRelativeError": 2.866350268249107e-09
+}

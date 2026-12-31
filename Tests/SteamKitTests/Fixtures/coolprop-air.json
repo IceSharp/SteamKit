@@ -1,0 +1,93 @@
+{
+  "generator": "Scripts/export_air_reference.py",
+  "coolPropVersion": "7.2.0",
+  "coolPropGitRevision": "98b3523d5daa98454618d381d2ae53f7471d216b",
+  "source": "https://coolprop.org/fluid_properties/HumidAir.html",
+  "units": "C, MPa absolute, kg water/kg dry air, kg humid air/m3, kJ/kg dry air; dryCp kJ/(kg K)",
+  "cases": [
+    {
+      "name": "low-temperature",
+      "temperatureC": 5,
+      "pressureMPa": 0.101325,
+      "relativeHumidity": 0.8,
+      "humidityRatio": 0.0043321661870485756,
+      "density": 1.266474218179161,
+      "enthalpy": 15.898993818974937,
+      "dewPointC": 1.8418694369613036,
+      "wetBulbC": 3.5852148259410797,
+      "dryCp": 1.0038538613329286,
+      "dryEnthalpy": 5.028627863893693,
+      "dryDensity": 1.2697421546758811
+    },
+    {
+      "name": "room-temperature",
+      "temperatureC": 20,
+      "pressureMPa": 0.101325,
+      "relativeHumidity": 0.5,
+      "humidityRatio": 0.007293697701974733,
+      "density": 1.1993592767723618,
+      "enthalpy": 38.62283892386789,
+      "dewPointC": 9.274425815048403,
+      "wetBulbC": 13.77646885816148,
+      "dryCp": 1.0044554746854655,
+      "dryEnthalpy": 20.11776234532165,
+      "dryDensity": 1.2045751824931505
+    },
+    {
+      "name": "summer",
+      "temperatureC": 35,
+      "pressureMPa": 0.101325,
+      "relativeHumidity": 0.6,
+      "humidityRatio": 0.021546660809341207,
+      "density": 1.1314240872610002,
+      "enthalpy": 90.47242502702497,
+      "dewPointC": 26.072762356801377,
+      "wetBulbC": 28.174333862167316,
+      "dryCp": 1.0051973146438165,
+      "dryEnthalpy": 35.21383982019999,
+      "dryDensity": 1.145787651724712
+    },
+    {
+      "name": "hot-humid",
+      "temperatureC": 60,
+      "pressureMPa": 0.101325,
+      "relativeHumidity": 0.9,
+      "humidityRatio": 0.1348607448608522,
+      "density": 0.9893167607481606,
+      "enthalpy": 412.2144385088617,
+      "dewPointC": 57.74334523252662,
+      "wetBulbC": 57.889920729290736,
+      "dryCp": 1.006776554100984,
+      "dryEnthalpy": 60.3967605390615,
+      "dryDensity": 1.0596266927981994
+    },
+    {
+      "name": "high-altitude",
+      "temperatureC": 15,
+      "pressureMPa": 0.07,
+      "relativeHumidity": 0.6,
+      "humidityRatio": 0.009257393862075995,
+      "density": 0.8418978815709086,
+      "enthalpy": 38.56838177287958,
+      "dewPointC": 7.309172009080498,
+      "wetBulbC": 10.154218498545958,
+      "dryCp": 1.0042399978492773,
+      "dryEnthalpy": 15.078700448231306,
+      "dryDensity": 0.8465479025866208
+    },
+    {
+      "name": "hot-air",
+      "temperatureC": 180,
+      "pressureMPa": 0.101325,
+      "relativeHumidity": 0.005,
+      "humidityRatio": 0.03237315578543571,
+      "density": 0.7642362192862187,
+      "enthalpy": 274.01736698766376,
+      "dewPointC": 32.8418235872611,
+      "wetBulbC": 50.78131715931738,
+      "dryCp": 1.021005490684471,
+      "dryEnthalpy": 182.05735382375482,
+      "dryDensity": 0.7787445589804212
+    }
+  ]
+}

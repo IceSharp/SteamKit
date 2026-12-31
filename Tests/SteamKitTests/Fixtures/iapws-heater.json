@@ -1,0 +1,423 @@
+{
+  "generator": "Scripts/export_heater_reference.py",
+  "iapwsVersion": "1.5.5",
+  "units": "MPa absolute, C, kJ/kg, t/h, kW; coal kg/h at eta_m=0.4 and LHV=29307.6 kJ/kg",
+  "performance": [
+    {
+      "name": "high-pressure",
+      "steamPressureMPa": 3.5,
+      "steamTempC": 330,
+      "steamQuality": null,
+      "feedwaterPressureMPa": 20,
+      "inletTempC": 180,
+      "outletTempC": 230,
+      "drainTempC": 185,
+      "flowTH": 1000,
+      "incomingDrains": [],
+      "heatLossKW": 50,
+      "expected": {
+        "ttd": 12.561711590615914,
+        "dca": 5,
+        "heatKW": 61451.92670659131,
+        "incomingHeatKW": 0,
+        "extractionTH": 97.5698008946697,
+        "totalDrainTH": 97.5698008946697,
+        "inletH": 773.1553901158608,
+        "outletH": 994.3823262595895,
+        "drainH": 786.4736132545044
+      }
+    },
+    {
+      "name": "negative-ttd",
+      "steamPressureMPa": 3.5,
+      "steamTempC": 330,
+      "steamQuality": null,
+      "feedwaterPressureMPa": 20,
+      "inletTempC": 200,
+      "outletTempC": 245,
+      "drainTempC": 205,
+      "flowTH": 1000,
+      "incomingDrains": [],
+      "heatLossKW": 0,
+      "expected": {
+        "ttd": -2.4382884093840858,
+        "dca": 5,
+        "heatKW": 56354.887335588945,
+        "incomingHeatKW": 0,
+        "extractionTH": 93.0619077594661,
+        "totalDrainTH": 93.0619077594661,
+        "inletH": 860.3911473871318,
+        "outletH": 1063.268741795252,
+        "drainH": 875.6611175697999
+      }
+    },
+    {
+      "name": "low-pressure-wet-steam-cascade",
+      "steamPressureMPa": 0.1,
+      "steamTempC": null,
+      "steamQuality": 0.95,
+      "feedwaterPressureMPa": 1,
+      "inletTempC": 50,
+      "outletTempC": 90,
+      "drainTempC": 55,
+      "flowTH": 2000,
+      "incomingDrains": [
+        {
+          "flowTH": 30,
+          "enthalpyKJPerKg": 589.2899898420688
+        }
+      ],
+      "heatLossKW": 0,
+      "expected": {
+        "ttd": 9.605918611337643,
+        "dca": 5,
+        "heatKW": 93055.5688105766,
+        "incomingHeatKW": 2991.477432746364,
+        "extractionTH": 139.04970934308608,
+        "totalDrainTH": 169.04970934308608,
+        "inletH": 210.18791059112854,
+        "outletH": 377.68793445016644,
+        "drainH": 230.31269791250517
+      }
+    }
+  ],
+  "deterioration": [
+    {
+      "cascade": false,
+      "baselineLower": {
+        "ttd": 6.836243876845117,
+        "dca": 5,
+        "heatKW": 52850.42048563568,
+        "incomingHeatKW": 0,
+        "extractionTH": 77.4081073359945,
+        "totalDrainTH": 77.4081073359945,
+        "inletH": 426.548023929698,
+        "outletH": 616.8095376779864,
+        "drainH": 440.49345502053575
+      },
+      "actualLower": {
+        "ttd": 16.836243876845117,
+        "dca": 10,
+        "heatKW": 41020.980674916544,
+        "incomingHeatKW": 0,
+        "extractionTH": 60.602926213023466,
+        "totalDrainTH": 60.602926213023466,
+        "inletH": 426.548023929698,
+        "outletH": 574.2235543593976,
+        "drainH": 461.62281632675996
+      },
+      "baselineHigher": {
+        "ttd": 12.38453531849052,
+        "dca": 5,
+        "heatKW": 66418.98370033588,
+        "incomingHeatKW": 0,
+        "extractionTH": 100.00103163583807,
+        "totalDrainTH": 100.00103163583807,
+        "inletH": 616.8095376779864,
+        "outletH": 855.9178789991956,
+        "drainH": 633.1931295685877
+      },
+      "actualHigher": {
+        "ttd": 12.38453531849052,
+        "dca": 5,
+        "heatKW": 78248.42351105502,
+        "incomingHeatKW": 0,
+        "extractionTH": 115.73361616745079,
+        "totalDrainTH": 115.73361616745079,
+        "inletH": 574.2235543593976,
+        "outletH": 855.9178789991956,
+        "drainH": 590.2630834974063
+      },
+      "lowerChangeTH": -16.805181122971035,
+      "higherChangeTH": 15.732584531612716,
+      "lowerRemainingWork": 580.260620989949,
+      "higherRemainingWork": 775.9260490312491,
+      "powerLossKW": 682.2048117779609,
+      "coalChangeKgPerH": 209.49662565347035
+    },
+    {
+      "cascade": true,
+      "baselineLower": {
+        "ttd": 6.836243876845117,
+        "dca": 5,
+        "heatKW": 52850.42048563568,
+        "incomingHeatKW": 5352.823958526511,
+        "extractionTH": 69.5680188802192,
+        "totalDrainTH": 169.56905051605727,
+        "inletH": 426.548023929698,
+        "outletH": 616.8095376779864,
+        "drainH": 440.49345502053575
+      },
+      "actualLower": {
+        "ttd": 16.836243876845117,
+        "dca": 10,
+        "heatKW": 41020.980674916544,
+        "incomingHeatKW": 4135.556473446086,
+        "extractionTH": 54.49320334227558,
+        "totalDrainTH": 170.22681950972637,
+        "inletH": 426.548023929698,
+        "outletH": 574.2235543593976,
+        "drainH": 461.62281632675996
+      },
+      "baselineHigher": {
+        "ttd": 12.38453531849052,
+        "dca": 5,
+        "heatKW": 66418.98370033588,
+        "incomingHeatKW": 0,
+        "extractionTH": 100.00103163583807,
+        "totalDrainTH": 100.00103163583807,
+        "inletH": 616.8095376779864,
+        "outletH": 855.9178789991956,
+        "drainH": 633.1931295685877
+      },
+      "actualHigher": {
+        "ttd": 12.38453531849052,
+        "dca": 5,
+        "heatKW": 78248.42351105502,
+        "incomingHeatKW": 0,
+        "extractionTH": 115.73361616745079,
+        "totalDrainTH": 115.73361616745079,
+        "inletH": 574.2235543593976,
+        "outletH": 855.9178789991956,
+        "drainH": 590.2630834974063
+      },
+      "lowerChangeTH": -15.074815537943621,
+      "higherChangeTH": 15.732584531612716,
+      "lowerRemainingWork": 580.260620989949,
+      "higherRemainingWork": 775.9260490312491,
+      "powerLossKW": 961.1112031411953,
+      "coalChangeKgPerH": 295.14531480813025
+    }
+  ],
+  "bypass": [
+    {
+      "name": "high-pressure-mix",
+      "pressureMPa": 20,
+      "coldTempC": 180,
+      "hotTempC": 280,
+      "mixedTempC": 264.0897191398917,
+      "fraction": 0.17,
+      "flowTH": 1000,
+      "deficitKW": 21634.29023830468
+    },
+    {
+      "name": "low-pressure-mix",
+      "pressureMPa": 1,
+      "coldTempC": 50,
+      "hotTempC": 140,
+      "mixedTempC": 132.9018104178458,
+      "fraction": 0.08,
+      "flowTH": 2000,
+      "deficitKW": 16863.385968032264
+    }
+  ],
+  "screening": [
+    {
+      "name": "hp-complete",
+      "shellPressureMPa": 3.9,
+      "inletTempC": 212,
+      "outletTempC": 246.5,
+      "drainTempC": 217.6,
+      "expected": {
+        "saturationTempC": 248.86065361891428,
+        "ttd": 2.3606536189142844,
+        "dca": 5.599999999999994,
+        "rise": 34.5,
+        "subcooling": 31.26065361891429
+      }
+    },
+    {
+      "name": "lp-vacuum-shell",
+      "shellPressureMPa": 0.02,
+      "inletTempC": 50,
+      "outletTempC": 57.3,
+      "drainTempC": 55.0,
+      "expected": {
+        "saturationTempC": 60.05864266005824,
+        "ttd": 2.7586426600582428,
+        "dca": 5.0,
+        "rise": 7.299999999999997,
+        "subcooling": 5.05864266005824
+      }
+    },
+    {
+      "name": "ttd-only",
+      "shellPressureMPa": 5.9,
+      "inletTempC": null,
+      "outletTempC": 276,
+      "drainTempC": null,
+      "expected": {
+        "saturationTempC": 274.49193716237835,
+        "ttd": -1.508062837621651,
+        "dca": null,
+        "rise": null,
+        "subcooling": null
+      }
+    },
+    {
+      "name": "dca-and-rise-without-pressure",
+      "shellPressureMPa": null,
+      "inletTempC": 100,
+      "outletTempC": 124.6,
+      "drainTempC": 105.6,
+      "expected": {
+        "saturationTempC": null,
+        "ttd": null,
+        "dca": 5.599999999999994,
+        "rise": 24.599999999999994,
+        "subcooling": null
+      }
+    },
+    {
+      "name": "subcooling-only",
+      "shellPressureMPa": 0.25,
+      "inletTempC": null,
+      "outletTempC": null,
+      "drainTempC": 105.6,
+      "expected": {
+        "saturationTempC": 127.41362925665567,
+        "ttd": null,
+        "dca": null,
+        "rise": null,
+        "subcooling": 21.813629256655673
+      }
+    }
+  ],
+  "samples": [
+    {
+      "name": "hp-heater",
+      "preset": "highPressure",
+      "steamPressureMPa": 3.9,
+      "steamTempC": 335,
+      "feedwaterPressureMPa": 19.5,
+      "inletTempC": 212,
+      "outletTempC": 246.5,
+      "drainTempC": 217.6,
+      "flowTH": 950,
+      "incomingDrains": [],
+      "expected": {
+        "ttd": 2.3606536189142844,
+        "dca": 5.599999999999994,
+        "heatKW": 41402.34384026163,
+        "incomingHeatKW": 0,
+        "extractionTH": 70.14360963466741,
+        "totalDrainTH": 70.14360963466741,
+        "inletH": 913.2695202957348,
+        "outletH": 1070.162612743042,
+        "drainH": 933.0576671734949,
+        "saturationTempC": 248.86065361891428,
+        "subcooling": 31.26065361891429,
+        "steamH": 3057.9616833944815
+      }
+    },
+    {
+      "name": "lp-heater",
+      "preset": "lowPressure",
+      "steamPressureMPa": 0.25,
+      "steamTempC": 180,
+      "feedwaterPressureMPa": 1.6,
+      "inletTempC": 100,
+      "outletTempC": 124.6,
+      "drainTempC": 105.6,
+      "flowTH": 750,
+      "incomingDrains": [],
+      "expected": {
+        "ttd": 2.8136292566556733,
+        "dca": 5.599999999999994,
+        "heatKW": 21683.392026913363,
+        "incomingHeatKW": 0,
+        "extractionTH": 32.7339148485452,
+        "totalDrainTH": 32.7339148485452,
+        "inletH": 420.22500053556865,
+        "outletH": 524.3052822647528,
+        "drainH": 442.84258680324575,
+        "saturationTempC": 127.41362925665567,
+        "subcooling": 21.813629256655673,
+        "steamH": 2827.5317282658766
+      }
+    },
+    {
+      "name": "negative-ttd",
+      "preset": "highPressure",
+      "steamPressureMPa": 5.9,
+      "steamTempC": 380,
+      "feedwaterPressureMPa": 20,
+      "inletTempC": 246.5,
+      "outletTempC": 276,
+      "drainTempC": 252,
+      "flowTH": 950,
+      "incomingDrains": [],
+      "expected": {
+        "ttd": -1.508062837621651,
+        "dca": 5.5,
+        "heatKW": 37258.52562625055,
+        "incomingHeatKW": 0,
+        "extractionTH": 65.98123462706968,
+        "totalDrainTH": 65.98123462706968,
+        "inletH": 1070.2431383970293,
+        "outletH": 1211.4333407701893,
+        "drainH": 1095.3514005096233,
+        "saturationTempC": 274.49193716237835,
+        "subcooling": 22.49193716237835,
+        "steamH": 3128.212607375751
+      }
+    },
+    {
+      "name": "ttd-high",
+      "preset": "highPressure",
+      "steamPressureMPa": 3.9,
+      "steamTempC": 335,
+      "feedwaterPressureMPa": 19.5,
+      "inletTempC": 212,
+      "outletTempC": 240,
+      "drainTempC": 217.6,
+      "flowTH": 950,
+      "incomingDrains": [],
+      "expected": {
+        "ttd": 8.860653618914284,
+        "dca": 5.599999999999994,
+        "heatKW": 33450.837603178865,
+        "incomingHeatKW": 0,
+        "extractionTH": 56.67221411045613,
+        "totalDrainTH": 56.67221411045613,
+        "inletH": 913.2695202957348,
+        "outletH": 1040.030589107781,
+        "drainH": 933.0576671734949,
+        "saturationTempC": 248.86065361891428,
+        "subcooling": 31.26065361891429,
+        "steamH": 3057.9616833944815
+      }
+    },
+    {
+      "name": "cascade-drain",
+      "preset": "highPressure",
+      "steamPressureMPa": 3.9,
+      "steamTempC": 335,
+      "feedwaterPressureMPa": 19.5,
+      "inletTempC": 212,
+      "outletTempC": 246.5,
+      "drainTempC": 217.6,
+      "flowTH": 950,
+      "incomingDrains": [
+        {
+          "flowTH": 68,
+          "enthalpyKJPerKg": 1095.4
+        }
+      ],
+      "expected": {
+        "ttd": 2.3606536189142844,
+        "dca": 5.599999999999994,
+        "heatKW": 41402.34384026163,
+        "incomingHeatKW": 3066.466286722876,
+        "extractionTH": 64.94842032355912,
+        "totalDrainTH": 132.9484203235591,
+        "inletH": 913.2695202957348,
+        "outletH": 1070.162612743042,
+        "drainH": 933.0576671734949,
+        "saturationTempC": 248.86065361891428,
+        "subcooling": 31.26065361891429,
+        "steamH": 3057.9616833944815
+      }
+    }
+  ]
+}
